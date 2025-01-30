@@ -15,7 +15,7 @@ array:
   - |
     objectName: %s
     objectType: secret
-	objectEncoding: %s
+    objectEncoding: %s
 `
 )
 
